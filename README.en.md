@@ -63,6 +63,9 @@ Tell them why you chose the book, too, if they ask.
   - "What the Unconscious, Consciousness and the Observer would always have settled between them became 2 : 2 once an AI joined."
   - "If I could, I'd rather have a piping-hot iron pan than Teflon."
 
+- **The Logbook of the Pepe — Volume 1: One Meter to Departure** (collaborative fiction, ongoing; in Japanese) — [books/pepe-go-kokai-nisshi-vol1.json](books/pepe-go-kokai-nisshi-vol1.json)
+  Getting an octopus in eight right-foot socks aboard proves harder than leaving port. A story co-written in the Mars House lobby, with contributor and source notes.
+
 ### Coming soon
 
 - The Universe Models — paid. Buyers may simulate, tinker, and use them freely; in exchange, they promise to come back and report what they found.
